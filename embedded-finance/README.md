@@ -1,6 +1,6 @@
-# Stripe Issuing and Treasury: An Embedded Finance starter application
+# Stripe Issuing and Financial Accounts for platforms: An Embedded Finance starter application
 
-This sample demonstrates a basic web application with embedded finance features built on Stripe’s Issuing and Treasury APIs.
+This sample demonstrates a basic web application with embedded finance features built on Stripe’s Issuing and Financial Accounts APIs.
 
 <p align="center">
   <img width="715" alt="Issuing and Treasury sample app card details screenshot" src="https://github.com/stripe-samples/issuing-treasury/assets/103917180/5acecf09-d65d-499c-9171-eb187656dd2b" />
@@ -15,9 +15,15 @@ This sample demonstrates a basic web application with embedded finance features 
 - Simulate test payments ⚡
 - Review transactions 📃
 
+## Use this sample as your own platforms integration starter
+
+If you are building your own platform with Issuing + Financial Accounts, start from this app and follow:
+
+- [`PLATFORMS_STARTER.md`](./PLATFORMS_STARTER.md): code map, customization path, and production hardening checklist.
+
 ## Prerequisites
 
-- Activate Stripe Issuing and Treasury in test mode through this link: <https://dashboard.stripe.com/setup/treasury/activate?a=1>
+- Activate Stripe Issuing and Financial Accounts in test mode through this link: <https://dashboard.stripe.com/setup/treasury/activate?a=1>
 - Obtain your Stripe API keys at <https://dashboard.stripe.com/test/apikeys>
 
 ## Deploy the sample app to the cloud
